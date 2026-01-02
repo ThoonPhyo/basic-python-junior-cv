@@ -1,0 +1,124 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+}
+
+/* header */
+.header {
+  /* border: 2px solid black; */
+  font-family: "Playfair Display", serif;
+  width: 100%;
+  padding-top: 30px;
+  text-align: center;
+  color: #1a1815;
+  background: linear-gradient(to right, #606060, #c2c5c8);
+  /* #C2C5C8 */
+}
+.header p {
+  font-family: "PT Sans", sans-serif;
+  padding: 20px;
+}
+
+/* nav section */
+nav {
+  background: #d1d1d1;
+  padding: 8px;
+}
+
+nav a {
+  font-family: "PT Sans", sans-serif;
+  text-decoration: none;
+  color: black;
+  padding-right: 4px;
+}
+
+/* about-me section */
+.about-me {
+  border: 1px solid #9c9c9c;
+  height: 180px;
+  padding: 20px;
+  margin: 14px;
+  background-color: #eaeaea;
+}
+
+.about-me h2 {
+  padding-top: 8px;
+  padding-bottom: 6px;
+}
+
+.about-me img {
+  width: 200px;
+  height: 100px;
+  float: left;
+  padding: 5px 10px 0 0;
+}
+
+/* my-skills section */
+.skills {
+  border: 1px solid #9c9c9c;
+  /* height: 150px; */
+  padding: 20px;
+  margin: 14px;
+  background-color: #eaeaea;
+}
+
+.skills h2 {
+  padding-top: 8px;
+  padding-bottom: 6px;
+}
+
+.table {
+  border-collapse: collapse;
+  width: 100%;
+  text-align: center;
+  padding: 10px;
+  margin-top: 10px;
+  margin-bottom: 10px;
+}
+
+.table th,
+td {
+  padding: 6px;
+}
+
+/* contact-me section */
+.contact-me {
+  border: 1px solid #9c9c9c;
+  /* height: 350px; */
+  padding: 20px;
+  margin: 14px;
+  background-color: #eaeaea;
+}
+
+.contact-me h2 {
+  padding-top: 8px;
+  padding-bottom: 6px;
+}
+
+.contact-me input,
+textarea {
+  width: 100%;
+  margin-right: 0;
+  margin-top: 5px;
+}
+
+.contact-me button {
+  width: 100%;
+  margin-bottom: 5px;
+  padding: 7px;
+}
+
+/* send button hover */
+.contact-me button:hover {
+  background-color: #606060;
+  border: 2px solid ;
+  font-size: 16px;
+}
+
+/* footer section */
+footer {
+  width: 100%;
+  padding: 29px;
+  background-color: #606060;
+  text-align: center;
+}
